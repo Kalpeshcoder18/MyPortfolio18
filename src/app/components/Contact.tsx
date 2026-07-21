@@ -312,7 +312,7 @@ function EarthGlobe() {
           onTouchStart={e => grab(e.touches[0].clientX)}
           onTouchMove={e => { e.preventDefault(); move(e.touches[0].clientX); }}
           onTouchEnd={release}
-          style={{ cursor: dragging ? 'grabbing' : 'grab', borderRadius: '50%', touchAction: 'none', display: 'block' }}
+          style={{ cursor: dragging ? 'grabbing' : 'grab', borderRadius: '50%', touchAction: 'none', display: 'block', maxWidth: '100%', height: 'auto' }}
         />
       </div>
 
@@ -410,7 +410,7 @@ function PagerDevice() {
         </div>
 
         {/* Social pill buttons */}
-        <div className="flex items-center gap-2 mb-2.5">
+        <div className="flex flex-wrap items-center gap-2 mb-2.5">
           <div className="flex flex-col gap-1 mr-1">{[0, 1, 2].map(i => <span key={i} style={{ display: 'block', width: 14, height: 1.5, background: 'rgba(255,255,255,0.12)', borderRadius: 1 }} />)}</div>
           {[
             { label: 'GitHub', href: 'https://github.com/Kalpeshcoder18', Icon: Github },
@@ -432,7 +432,7 @@ function PagerDevice() {
         </div>
 
         {/* Copy + Resume */}
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           <motion.button onClick={copyEmail}
             className="flex items-center gap-1.5 px-3 py-2 flex-1 justify-center"
             style={{ background: 'rgba(255,255,255,0.03)', border: `1px solid ${emailCopied ? 'rgba(74,222,128,0.35)' : 'rgba(255,255,255,0.08)'}`, borderRadius: 100, fontFamily: 'JetBrains Mono, monospace', fontSize: 9, letterSpacing: '0.12em', color: emailCopied ? '#4ade80' : 'rgba(255,255,255,0.3)' }}

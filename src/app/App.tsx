@@ -17,7 +17,7 @@ export default function App() {
   const [showIntro, setShowIntro] = useState(true);
 
   return (
-    <div className="min-h-screen bg-black text-white" style={{ fontFamily: 'Inter, sans-serif' }}>
+    <div className="min-h-screen bg-black text-white overflow-x-hidden" style={{ fontFamily: 'Inter, sans-serif' }}>
       {/* Global film grain */}
       <div
         className="fixed inset-0 pointer-events-none z-[9998] opacity-[0.032]"

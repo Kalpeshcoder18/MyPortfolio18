@@ -202,7 +202,7 @@ function RunModal({ project, onClose }: { project: Project; onClose: () => void 
                 fontFamily: 'JetBrains Mono, monospace',
                 color: line.color ?? 'rgba(255,255,255,0.4)',
                 fontWeight: line.bold ? 600 : 400,
-                whiteSpace: 'pre',
+                whiteSpace: 'pre-wrap',
               }}
               initial={{ opacity: 0, x: -6 }}
               animate={{ opacity: 1, x: 0 }}
@@ -241,7 +241,7 @@ function RunModal({ project, onClose }: { project: Project; onClose: () => void 
                 <div className="flex-1 h-px" style={{ background: 'rgba(255,255,255,0.06)' }} />
               </div>
 
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {/* GitHub — primary */}
                 <motion.a
                   href={project.github}
@@ -546,7 +546,7 @@ export function Projects() {
             </span>
             <span className="text-[10px]" style={{ fontFamily: 'JetBrains Mono, monospace', color: 'rgba(255,255,255,0.2)' }}>{project.file}</span>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="hidden sm:flex items-center gap-4">
             <span className="text-[10px]" style={{ fontFamily: 'JetBrains Mono, monospace', color: 'rgba(255,255,255,0.2)' }}>TypeScript</span>
             <span className="text-[10px]" style={{ fontFamily: 'JetBrains Mono, monospace', color: 'rgba(255,255,255,0.2)' }}>UTF-8</span>
             <span className="text-[10px]" style={{ fontFamily: 'JetBrains Mono, monospace', color: 'rgba(255,255,255,0.2)' }}>Ln {visibleLines}, Col 1</span>

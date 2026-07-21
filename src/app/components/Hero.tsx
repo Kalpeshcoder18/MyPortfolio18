@@ -76,7 +76,7 @@ function ScrambleName({ text, outline = false }: { text: string; outline?: boole
   return (
     <h1
       className="leading-[0.88] uppercase select-none"
-      style={{ fontFamily: 'Anton, sans-serif', fontSize: 'clamp(72px, 15vw, 220px)' }}
+      style={{ fontFamily: 'Anton, sans-serif', fontSize: 'clamp(40px, 12vw, 220px)' }}
     >
       {text.split('').map((char, i) => (
         <ScrambleLetter key={i} char={char} outline={outline} />
@@ -109,14 +109,6 @@ export function Hero() {
       {/* Atmospheric glow */}
       <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse 60% 50% at 50% 55%, rgba(60,30,180,0.12) 0%, transparent 70%)' }} />
 
-      {/* Red vertical accent */}
-      <motion.div
-        className="absolute left-10 top-0 w-px"
-        style={{ background: '#ff2828', height: '38%', transformOrigin: 'top' }}
-        initial={{ scaleY: 0 }}
-        animate={{ scaleY: 1 }}
-        transition={{ duration: 1.3, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-      />
 
       {/* Top-left clock */}
       <motion.div className="absolute top-20 left-6 md:left-10 flex flex-col gap-1.5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }}>

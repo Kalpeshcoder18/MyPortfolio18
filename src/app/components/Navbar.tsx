@@ -129,7 +129,7 @@ export function Navbar() {
         style={{ fontFamily: 'Anton, sans-serif' }}
       />
 
-      <div className="flex items-center gap-10">
+      <div className="flex items-center gap-4 sm:gap-6 md:gap-10">
         {[
           { label: 'WORK', id: 'work' },
           { label: 'JOURNEY', id: 'journey' },

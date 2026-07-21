@@ -119,12 +119,9 @@ export function BentoAbout() {
       </motion.div>
 
       {/* Bento grid */}
-      <div
-        className="grid gap-3"
-        style={{ gridTemplateColumns: 'repeat(3, 1fr)', gridTemplateRows: 'auto auto auto' }}
-      >
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         {/* About text — large card */}
-        <BentoCard className="flex flex-col justify-between" style={{ gridColumn: '1 / 3', gridRow: '1 / 3' }}>
+        <BentoCard className="flex flex-col justify-between col-span-1 md:col-span-2 md:row-span-2">
           <div>
             <p className="text-white/30 text-[10px] tracking-[0.2em] mb-6" style={{ fontFamily: 'JetBrains Mono, monospace' }}>
               WHO I AM
@@ -194,7 +191,7 @@ export function BentoAbout() {
         </motion.div>
 
         {/* Skills bars card */}
-        <BentoCard className="col-span-2">
+        <BentoCard className="col-span-1 md:col-span-2">
           <p className="text-white/30 text-[10px] tracking-[0.2em] mb-5" style={{ fontFamily: 'JetBrains Mono, monospace' }}>CORE SKILLS</p>
           <div className="flex flex-col gap-4">
             {skills.map(({ name, pct }, i) => (

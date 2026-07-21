@@ -44,7 +44,7 @@ function ScrambleFooterText({ text, className, style }: { text: string; classNam
 export function Footer() {
   return (
     <footer
-      className="bg-black border-t px-6 md:px-12 py-6 flex items-center justify-between"
+      className="bg-black border-t px-6 md:px-12 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-center"
       style={{ borderColor: 'rgba(255,255,255,0.06)' }}
     >
       <ScrambleFooterText

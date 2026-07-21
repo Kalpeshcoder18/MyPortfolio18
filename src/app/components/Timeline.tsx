@@ -94,7 +94,7 @@ function Milestone({ m, index }: { m: typeof MILESTONES[0]; index: number }) {
       </div>
 
       {/* Center node */}
-      <div className="relative flex flex-col items-center shrink-0 md:w-[12%]">
+      <div className="relative flex flex-col items-center shrink-0 w-12 md:w-[12%]">
         {/* Year pill */}
         <motion.div
           className="relative z-10 px-3 py-1 mb-0"
@@ -268,13 +268,13 @@ export function Timeline() {
       <div className="relative">
         {/* Vertical line track */}
         <div
-          className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px md:-translate-x-1/2 hidden md:block"
+          className="absolute left-[24px] md:left-1/2 top-0 bottom-0 w-px -translate-x-1/2 md:-translate-x-1/2"
           style={{ background: 'rgba(255,255,255,0.05)' }}
         />
 
         {/* Animated fill line */}
         <div
-          className="absolute left-0 md:left-1/2 top-0 w-px md:-translate-x-1/2 hidden md:block overflow-hidden"
+          className="absolute left-[24px] md:left-1/2 top-0 w-px -translate-x-1/2 md:-translate-x-1/2 overflow-hidden"
           style={{ height: '100%' }}
         >
           <motion.div

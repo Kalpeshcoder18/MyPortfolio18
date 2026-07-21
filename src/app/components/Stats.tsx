@@ -39,11 +39,11 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 export function Stats() {
   return (
     <section className="bg-black border-t" style={{ borderColor: 'rgba(255,255,255,0.06)' }}>
-      <div className="grid grid-cols-2 md:grid-cols-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4">
         {stats.map((s, i) => (
           <motion.div
             key={i}
-            className="group px-8 py-16 border-r border-b md:border-b-0 flex flex-col justify-between hover:bg-white/[0.02] transition-colors duration-500"
+            className="group px-8 py-12 border-b border-r-0 sm:border-r md:border-b-0 flex flex-col justify-between hover:bg-white/[0.02] transition-colors duration-500"
             style={{ borderColor: 'rgba(255,255,255,0.06)' }}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
